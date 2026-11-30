@@ -398,7 +398,32 @@
       ],
       "sourceUrl": "https://doi.org/10.31693/KJPS.2025.03.48.2.7",
       "bufferPostId": "6b0d85dee3ada334c9ceb1f5",
-      "dueAt": "2026-12-01T00:33:00.000Z"
+      "dueAt": "2026-12-01T00:33:00.000Z",
+      "bufferReadback": {
+        "id": "6b0d85dee3ada334c9ceb1f5",
+        "text": "Leave for Seoul—or stay? Yoo-Jean Song’s interviews show how jobs, family ties and living costs shape regional youths’ choices, with insecurity on both sides. https://doi.org/10.31693/KJPS.2025.03.48.2.7 #RICKS #KoreanStudies",
+        "channelId": "6ac753de6a5c39ccb64e4719",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T00:33:00.000Z",
+        "assets": [
+          {
+            "source": "https://static.metricool.com/planner/202611/7203134-file-12826281786119756087.png",
+            "mimeType": "image/png"
+          },
+          {
+            "source": "https://raw.githubusercontent.com/yaechanlee/RICKS/main/site/assets/social/2026-11-30/RICKS-weekly-seoul-youth-X-02.png",
+            "mimeType": "image/png"
+          },
+          {
+            "source": "https://raw.githubusercontent.com/yaechanlee/RICKS/main/site/assets/social/2026-11-30/RICKS-weekly-seoul-youth-X-03.png",
+            "mimeType": "image/png"
+          }
+        ],
+        "metadata": {
+          "threadCount": 0,
+          "thread": []
+        }
+      }
     }
   }
 }
