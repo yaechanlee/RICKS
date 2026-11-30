@@ -426,7 +426,7 @@
       }
     },
     "classics:baekbeom-ilji-kim-gu": {
-      "status": "pending",
+      "status": "scheduled",
       "text": "Kim Gu’s Baekbeom Ilji (백범일지, 1947) is an independence-era memoir and a vision for Korea; institutions call it a classic and primary source. #RICKS #KoreanHistory https://encykorea.aks.ac.kr/Article/E0022125",
       "caption": "Kim Gu’s Baekbeom Ilji (백범일지, 1947) is an independence-era memoir and a vision for Korea; institutions call it a classic and primary source. #RICKS #KoreanHistory https://encykorea.aks.ac.kr/Article/E0022125",
       "thread": [
@@ -437,7 +437,9 @@
         "https://raw.githubusercontent.com/yaechanlee/RICKS/main/social-media/monthly-classics/2026-12-01/RICKS-x-classics-baekbeom-ilji-02.jpg",
         "https://raw.githubusercontent.com/yaechanlee/RICKS/main/social-media/monthly-classics/2026-12-01/RICKS-x-classics-baekbeom-ilji-03.jpg"
       ],
-      "sourceUrl": "https://encykorea.aks.ac.kr/Article/E0022125"
+      "sourceUrl": "https://encykorea.aks.ac.kr/Article/E0022125",
+      "bufferPostId": "6b0e0dfb72c127ea56007491",
+      "dueAt": "2026-12-02T00:58:00.000Z"
     }
   }
 }
