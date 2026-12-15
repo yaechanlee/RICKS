@@ -521,7 +521,32 @@
       ],
       "sourceUrl": "https://doi.org/10.15709/hswr.2025.45.2.517",
       "bufferPostId": "6b2024acd18d0397250a7134",
-      "dueAt": "2026-12-15T00:33:00.000Z"
+      "dueAt": "2026-12-15T00:33:00.000Z",
+      "bufferReadback": {
+        "id": "6b2024acd18d0397250a7134",
+        "text": "Why isn’t help with energy bills always enough? Lee and Kim link energy poverty among Korean voucher recipients to housing conditions, arguing for support that improves homes too. https://doi.org/10.15709/hswr.2025.45.2.517 #RICKS #EnergyPoverty",
+        "channelId": "6ac753de6a5c39ccb64e4719",
+        "status": "sent",
+        "dueAt": "2026-12-15T00:33:00.000Z",
+        "assets": [
+          {
+            "source": "https://raw.githubusercontent.com/yaechanlee/RICKS/main/social-media/weekly/2026-12-14/RICKS-weekly-energy-housing-20261214.jpg",
+            "mimeType": "image/jpeg"
+          },
+          {
+            "source": "https://raw.githubusercontent.com/yaechanlee/RICKS/main/social-media/weekly/2026-12-14/RICKS-weekly-energy-housing-X-02.jpg",
+            "mimeType": "image/jpeg"
+          },
+          {
+            "source": "https://raw.githubusercontent.com/yaechanlee/RICKS/main/social-media/weekly/2026-12-14/RICKS-weekly-energy-housing-X-03.jpg",
+            "mimeType": "image/jpeg"
+          }
+        ],
+        "metadata": {
+          "threadCount": 0,
+          "thread": []
+        }
+      }
     }
   }
 }
